@@ -51,6 +51,8 @@ In the screenshot below:
 
 I highlighted the change I made to the font when using Notepad.
 
+<img width="624" height="597" alt="image" src="https://github.com/user-attachments/assets/d9171f25-cfe1-4fac-9d1e-8b670907616e" />
+
 The changing of value occurs by noticing the `RegSetValue`. Then my Registry path is `HKCU\Software\Microsoft\Notepad`. The detail column shows what was changed. Result noted as successful. Ctrl+F, using the find feature at this point could be helpful as well if you have some ideas or other information to use to search through more efficiently.
 
 Registry activity was monitored using Process Monitor while modifying Notepad settings. Filtering for `notepad.exe` revealed registry writes to `HKCU\Software\Microsoft\Notepad`. Specifically, font-related values such as `lfFaceName` were updated, demonstrating how user preferences are stored and modified in the Windows registry.
